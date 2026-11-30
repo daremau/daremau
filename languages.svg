@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="267" viewBox="0 0 540 267" role="img" aria-labelledby="title">
+<title id="title">Distribución de lenguajes en repositorios públicos propios</title>
+<style>
+  text { fill: #1f2328; font: 14px system-ui, sans-serif; }
+  .percent { fill: #57606a; font-variant-numeric: tabular-nums; }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #e6edf3; }
+    .percent { fill: #9ca7b3; }
+  }
+</style>
+<clipPath id="bar"><rect x="4" y="4" width="532" height="9" rx="4.5"/></clipPath>
+<g clip-path="url(#bar)">
+<rect x="4.000" y="4" width="264.962" height="9" fill="#3178c6"/>
+<rect x="268.962" y="4" width="81.427" height="9" fill="#e34c26"/>
+<rect x="350.389" y="4" width="37.119" height="9" fill="#DA5B0B"/>
+<rect x="387.508" y="4" width="37.002" height="9" fill="#336790"/>
+<rect x="424.510" y="4" width="27.297" height="9" fill="#f1e05a"/>
+<rect x="451.807" y="4" width="22.794" height="9" fill="#a91e50"/>
+<rect x="474.600" y="4" width="17.965" height="9" fill="#c6538c"/>
+<rect x="492.566" y="4" width="11.950" height="9" fill="#b07219"/>
+<rect x="504.516" y="4" width="9.447" height="9" fill="#dea584"/>
+<rect x="513.963" y="4" width="8.512" height="9" fill="#3572A5"/>
+<rect x="522.474" y="4" width="5.084" height="9" fill="#663399"/>
+<rect x="527.558" y="4" width="4.958" height="9" fill="#355570"/>
+<rect x="532.516" y="4" width="1.298" height="9" fill="#00ADD8"/>
+<rect x="533.814" y="4" width="0.946" height="9" fill="#e38c00"/>
+<rect x="534.759" y="4" width="0.646" height="9" fill="#66D0DD"/>
+<rect x="535.405" y="4" width="0.371" height="9" fill="#384d54"/>
+<rect x="535.776" y="4" width="0.147" height="9" fill="#f34b7d"/>
+<rect x="535.924" y="4" width="0.039" height="9" fill="#89e051"/>
+<rect x="535.963" y="4" width="0.015" height="9" fill="#DA3434"/>
+<rect x="535.978" y="4" width="0.014" height="9" fill="#427819"/>
+<rect x="535.993" y="4" width="0.006" height="9" fill="#4F5D95"/>
+<rect x="535.998" y="4" width="0.002" height="9" fill="#3B2F63"/>
+</g>
+<circle cx="8" cy="30" r="4" fill="#3178c6"/>
+<text x="19" y="35">TypeScript</text>
+<text class="percent" x="249" y="35" text-anchor="end">49,80 %</text>
+<circle cx="8" cy="52" r="4" fill="#e34c26"/>
+<text x="19" y="57">HTML</text>
+<text class="percent" x="249" y="57" text-anchor="end">15,31 %</text>
+<circle cx="8" cy="74" r="4" fill="#DA5B0B"/>
+<text x="19" y="79">Jupyter Notebook</text>
+<text class="percent" x="249" y="79" text-anchor="end">6,98 %</text>
+<circle cx="8" cy="96" r="4" fill="#336790"/>
+<text x="19" y="101">PLpgSQL</text>
+<text class="percent" x="249" y="101" text-anchor="end">6,96 %</text>
+<circle cx="8" cy="118" r="4" fill="#f1e05a"/>
+<text x="19" y="123">JavaScript</text>
+<text class="percent" x="249" y="123" text-anchor="end">5,13 %</text>
+<circle cx="8" cy="140" r="4" fill="#a91e50"/>
+<text x="19" y="145">EJS</text>
+<text class="percent" x="249" y="145" text-anchor="end">4,28 %</text>
+<circle cx="8" cy="162" r="4" fill="#c6538c"/>
+<text x="19" y="167">SCSS</text>
+<text class="percent" x="249" y="167" text-anchor="end">3,38 %</text>
+<circle cx="8" cy="184" r="4" fill="#b07219"/>
+<text x="19" y="189">Java</text>
+<text class="percent" x="249" y="189" text-anchor="end">2,25 %</text>
+<circle cx="8" cy="206" r="4" fill="#dea584"/>
+<text x="19" y="211">Rust</text>
+<text class="percent" x="249" y="211" text-anchor="end">1,78 %</text>
+<circle cx="8" cy="228" r="4" fill="#3572A5"/>
+<text x="19" y="233">Python</text>
+<text class="percent" x="249" y="233" text-anchor="end">1,60 %</text>
+<circle cx="8" cy="250" r="4" fill="#663399"/>
+<text x="19" y="255">CSS</text>
+<text class="percent" x="249" y="255" text-anchor="end">0,96 %</text>
+<circle cx="278" cy="30" r="4" fill="#355570"/>
+<text x="289" y="35">GDScript</text>
+<text class="percent" x="519" y="35" text-anchor="end">0,93 %</text>
+<circle cx="278" cy="52" r="4" fill="#00ADD8"/>
+<text x="289" y="57">Go</text>
+<text class="percent" x="519" y="57" text-anchor="end">0,24 %</text>
+<circle cx="278" cy="74" r="4" fill="#e38c00"/>
+<text x="289" y="79">TSQL</text>
+<text class="percent" x="519" y="79" text-anchor="end">0,18 %</text>
+<circle cx="278" cy="96" r="4" fill="#66D0DD"/>
+<text x="289" y="101">templ</text>
+<text class="percent" x="519" y="101" text-anchor="end">0,12 %</text>
+<circle cx="278" cy="118" r="4" fill="#384d54"/>
+<text x="289" y="123">Dockerfile</text>
+<text class="percent" x="519" y="123" text-anchor="end">0,07 %</text>
+<circle cx="278" cy="140" r="4" fill="#f34b7d"/>
+<text x="289" y="145">C++</text>
+<text class="percent" x="519" y="145" text-anchor="end">0,03 %</text>
+<circle cx="278" cy="162" r="4" fill="#89e051"/>
+<text x="289" y="167">Shell</text>
+<text class="percent" x="519" y="167" text-anchor="end">&lt;0,01 %</text>
+<circle cx="278" cy="184" r="4" fill="#DA3434"/>
+<text x="289" y="189">CMake</text>
+<text class="percent" x="519" y="189" text-anchor="end">&lt;0,01 %</text>
+<circle cx="278" cy="206" r="4" fill="#427819"/>
+<text x="289" y="211">Makefile</text>
+<text class="percent" x="519" y="211" text-anchor="end">&lt;0,01 %</text>
+<circle cx="278" cy="228" r="4" fill="#4F5D95"/>
+<text x="289" y="233">PHP</text>
+<text class="percent" x="519" y="233" text-anchor="end">&lt;0,01 %</text>
+<circle cx="278" cy="250" r="4" fill="#3B2F63"/>
+<text x="289" y="255">Procfile</text>
+<text class="percent" x="519" y="255" text-anchor="end">&lt;0,01 %</text>
+</svg>
