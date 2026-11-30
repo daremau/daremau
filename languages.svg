@@ -10,23 +10,23 @@
 </style>
 <clipPath id="bar"><rect x="4" y="4" width="532" height="9" rx="4.5"/></clipPath>
 <g clip-path="url(#bar)">
-<rect x="4.000" y="4" width="264.962" height="9" fill="#3178c6"/>
-<rect x="268.962" y="4" width="81.427" height="9" fill="#e34c26"/>
-<rect x="350.389" y="4" width="37.119" height="9" fill="#DA5B0B"/>
-<rect x="387.508" y="4" width="37.002" height="9" fill="#336790"/>
-<rect x="424.510" y="4" width="27.297" height="9" fill="#f1e05a"/>
-<rect x="451.807" y="4" width="22.794" height="9" fill="#a91e50"/>
-<rect x="474.600" y="4" width="17.965" height="9" fill="#c6538c"/>
-<rect x="492.566" y="4" width="11.950" height="9" fill="#b07219"/>
-<rect x="504.516" y="4" width="9.447" height="9" fill="#dea584"/>
-<rect x="513.963" y="4" width="8.512" height="9" fill="#3572A5"/>
-<rect x="522.474" y="4" width="5.084" height="9" fill="#663399"/>
-<rect x="527.558" y="4" width="4.958" height="9" fill="#355570"/>
-<rect x="532.516" y="4" width="1.298" height="9" fill="#00ADD8"/>
-<rect x="533.814" y="4" width="0.946" height="9" fill="#e38c00"/>
-<rect x="534.759" y="4" width="0.646" height="9" fill="#66D0DD"/>
-<rect x="535.405" y="4" width="0.371" height="9" fill="#384d54"/>
-<rect x="535.776" y="4" width="0.147" height="9" fill="#f34b7d"/>
+<rect x="4.000" y="4" width="264.828" height="9" fill="#3178c6"/>
+<rect x="268.828" y="4" width="81.385" height="9" fill="#e34c26"/>
+<rect x="350.213" y="4" width="37.100" height="9" fill="#DA5B0B"/>
+<rect x="387.313" y="4" width="36.984" height="9" fill="#336790"/>
+<rect x="424.297" y="4" width="27.283" height="9" fill="#f1e05a"/>
+<rect x="451.580" y="4" width="22.782" height="9" fill="#a91e50"/>
+<rect x="474.362" y="4" width="17.956" height="9" fill="#c6538c"/>
+<rect x="492.318" y="4" width="11.944" height="9" fill="#b07219"/>
+<rect x="504.262" y="4" width="9.442" height="9" fill="#dea584"/>
+<rect x="513.704" y="4" width="8.777" height="9" fill="#3572A5"/>
+<rect x="522.481" y="4" width="5.081" height="9" fill="#663399"/>
+<rect x="527.562" y="4" width="4.956" height="9" fill="#355570"/>
+<rect x="532.518" y="4" width="1.297" height="9" fill="#00ADD8"/>
+<rect x="533.815" y="4" width="0.945" height="9" fill="#e38c00"/>
+<rect x="534.760" y="4" width="0.646" height="9" fill="#66D0DD"/>
+<rect x="535.406" y="4" width="0.371" height="9" fill="#384d54"/>
+<rect x="535.777" y="4" width="0.147" height="9" fill="#f34b7d"/>
 <rect x="535.924" y="4" width="0.039" height="9" fill="#89e051"/>
 <rect x="535.963" y="4" width="0.015" height="9" fill="#DA3434"/>
 <rect x="535.978" y="4" width="0.014" height="9" fill="#427819"/>
@@ -35,16 +35,16 @@
 </g>
 <circle cx="8" cy="30" r="4" fill="#3178c6"/>
 <text x="19" y="35">TypeScript</text>
-<text class="percent" x="249" y="35" text-anchor="end">49,80 %</text>
+<text class="percent" x="249" y="35" text-anchor="end">49,78 %</text>
 <circle cx="8" cy="52" r="4" fill="#e34c26"/>
 <text x="19" y="57">HTML</text>
-<text class="percent" x="249" y="57" text-anchor="end">15,31 %</text>
+<text class="percent" x="249" y="57" text-anchor="end">15,30 %</text>
 <circle cx="8" cy="74" r="4" fill="#DA5B0B"/>
 <text x="19" y="79">Jupyter Notebook</text>
-<text class="percent" x="249" y="79" text-anchor="end">6,98 %</text>
+<text class="percent" x="249" y="79" text-anchor="end">6,97 %</text>
 <circle cx="8" cy="96" r="4" fill="#336790"/>
 <text x="19" y="101">PLpgSQL</text>
-<text class="percent" x="249" y="101" text-anchor="end">6,96 %</text>
+<text class="percent" x="249" y="101" text-anchor="end">6,95 %</text>
 <circle cx="8" cy="118" r="4" fill="#f1e05a"/>
 <text x="19" y="123">JavaScript</text>
 <text class="percent" x="249" y="123" text-anchor="end">5,13 %</text>
@@ -59,10 +59,10 @@
 <text class="percent" x="249" y="189" text-anchor="end">2,25 %</text>
 <circle cx="8" cy="206" r="4" fill="#dea584"/>
 <text x="19" y="211">Rust</text>
-<text class="percent" x="249" y="211" text-anchor="end">1,78 %</text>
+<text class="percent" x="249" y="211" text-anchor="end">1,77 %</text>
 <circle cx="8" cy="228" r="4" fill="#3572A5"/>
 <text x="19" y="233">Python</text>
-<text class="percent" x="249" y="233" text-anchor="end">1,60 %</text>
+<text class="percent" x="249" y="233" text-anchor="end">1,65 %</text>
 <circle cx="8" cy="250" r="4" fill="#663399"/>
 <text x="19" y="255">CSS</text>
 <text class="percent" x="249" y="255" text-anchor="end">0,96 %</text>
