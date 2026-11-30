@@ -1,0 +1,321 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="966" viewBox="0 0 720 966" role="img" aria-labelledby="title">
+<title id="title">Lenguajes por repositorio</title>
+<style>
+  text { fill: #1f2328; font: 14px system-ui, sans-serif; }
+  @media (prefers-color-scheme: dark) { text { fill: #e6edf3; } }
+</style>
+<defs>
+  <clipPath id="repo-bar"><rect x="260" width="452" height="12" rx="4"/></clipPath>
+</defs>
+<circle cx="8" cy="10" r="4" fill="#f34b7d"/>
+<text x="19" y="15">C++</text>
+<circle cx="248" cy="10" r="4" fill="#DA3434"/>
+<text x="259" y="15">CMake</text>
+<circle cx="488" cy="10" r="4" fill="#663399"/>
+<text x="499" y="15">CSS</text>
+<circle cx="8" cy="30" r="4" fill="#384d54"/>
+<text x="19" y="35">Dockerfile</text>
+<circle cx="248" cy="30" r="4" fill="#a91e50"/>
+<text x="259" y="35">EJS</text>
+<circle cx="488" cy="30" r="4" fill="#355570"/>
+<text x="499" y="35">GDScript</text>
+<circle cx="8" cy="50" r="4" fill="#00ADD8"/>
+<text x="19" y="55">Go</text>
+<circle cx="248" cy="50" r="4" fill="#e34c26"/>
+<text x="259" y="55">HTML</text>
+<circle cx="488" cy="50" r="4" fill="#b07219"/>
+<text x="499" y="55">Java</text>
+<circle cx="8" cy="70" r="4" fill="#f1e05a"/>
+<text x="19" y="75">JavaScript</text>
+<circle cx="248" cy="70" r="4" fill="#DA5B0B"/>
+<text x="259" y="75">Jupyter Notebook</text>
+<circle cx="488" cy="70" r="4" fill="#427819"/>
+<text x="499" y="75">Makefile</text>
+<circle cx="8" cy="90" r="4" fill="#4F5D95"/>
+<text x="19" y="95">PHP</text>
+<circle cx="248" cy="90" r="4" fill="#336790"/>
+<text x="259" y="95">PLpgSQL</text>
+<circle cx="488" cy="90" r="4" fill="#3B2F63"/>
+<text x="499" y="95">Procfile</text>
+<circle cx="8" cy="110" r="4" fill="#3572A5"/>
+<text x="19" y="115">Python</text>
+<circle cx="248" cy="110" r="4" fill="#dea584"/>
+<text x="259" y="115">Rust</text>
+<circle cx="488" cy="110" r="4" fill="#c6538c"/>
+<text x="499" y="115">SCSS</text>
+<circle cx="8" cy="130" r="4" fill="#89e051"/>
+<text x="19" y="135">Shell</text>
+<circle cx="248" cy="130" r="4" fill="#66D0DD"/>
+<text x="259" y="135">templ</text>
+<circle cx="488" cy="130" r="4" fill="#e38c00"/>
+<text x="499" y="135">TSQL</text>
+<circle cx="8" cy="150" r="4" fill="#3178c6"/>
+<text x="19" y="155">TypeScript</text>
+<g transform="translate(0 174)">
+<title>15-walking-distance</title>
+<text x="4" y="11">15-walking-distance</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="442.997" height="12" fill="#e34c26"><title>HTML: 98,01 %</title></rect>
+<rect x="702.997" width="4.654" height="12" fill="#3572A5"><title>Python: 1,03 %</title></rect>
+<rect x="707.652" width="2.467" height="12" fill="#663399"><title>CSS: 0,55 %</title></rect>
+<rect x="710.118" width="1.882" height="12" fill="#f1e05a"><title>JavaScript: 0,42 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 198)">
+<title>2D-Physics-Engine-cpp</title>
+<text x="4" y="11">2D-Physics-Engine-cpp</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="410.137" height="12" fill="#f34b7d"><title>C++: 90,74 %</title></rect>
+<rect x="670.137" width="41.863" height="12" fill="#DA3434"><title>CMake: 9,26 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 222)">
+<title>agent-chat-share</title>
+<text x="4" y="11">agent-chat-share</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#dea584"><title>Rust: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 246)">
+<title>atlas-crm</title>
+<text x="4" y="11">atlas-crm</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="375.546" height="12" fill="#3178c6"><title>TypeScript: 83,09 %</title></rect>
+<rect x="635.546" width="73.660" height="12" fill="#336790"><title>PLpgSQL: 16,30 %</title></rect>
+<rect x="709.206" width="1.727" height="12" fill="#f1e05a"><title>JavaScript: 0,38 %</title></rect>
+<rect x="710.932" width="0.598" height="12" fill="#663399"><title>CSS: 0,13 %</title></rect>
+<rect x="711.531" width="0.469" height="12" fill="#384d54"><title>Dockerfile: 0,10 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 270)">
+<title>audible-scraper</title>
+<text x="4" y="11">audible-scraper</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#3572A5"><title>Python: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 294)">
+<title>backend-dev</title>
+<text x="4" y="11">backend-dev</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#f1e05a"><title>JavaScript: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 318)">
+<title>btc-low-high-returns-insights</title>
+<text x="4" y="11">btc-low-high-returns-insights</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#DA5B0B"><title>Jupyter Notebook: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 342)">
+<title>CitaVet</title>
+<text x="4" y="11">CitaVet</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="448.153" height="12" fill="#3178c6"><title>TypeScript: 99,15 %</title></rect>
+<rect x="708.153" width="3.053" height="12" fill="#663399"><title>CSS: 0,68 %</title></rect>
+<rect x="711.205" width="0.795" height="12" fill="#f1e05a"><title>JavaScript: 0,18 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 366)">
+<title>csv-to-postgres-script</title>
+<text x="4" y="11">csv-to-postgres-script</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#3572A5"><title>Python: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 390)">
+<title>daremau</title>
+<text x="4" y="11">daremau</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#3572A5"><title>Python: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 414)">
+<title>eCommerceWeb</title>
+<text x="4" y="11">eCommerceWeb</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="260.309" height="12" fill="#f1e05a"><title>JavaScript: 57,59 %</title></rect>
+<rect x="520.309" width="184.211" height="12" fill="#c6538c"><title>SCSS: 40,75 %</title></rect>
+<rect x="704.520" width="6.673" height="12" fill="#e34c26"><title>HTML: 1,48 %</title></rect>
+<rect x="711.194" width="0.806" height="12" fill="#663399"><title>CSS: 0,18 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 438)">
+<title>eda_restaurant</title>
+<text x="4" y="11">eda_restaurant</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#DA5B0B"><title>Jupyter Notebook: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 462)">
+<title>elearning</title>
+<text x="4" y="11">elearning</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="168.862" height="12" fill="#a91e50"><title>EJS: 37,36 %</title></rect>
+<rect x="428.862" width="148.415" height="12" fill="#f1e05a"><title>JavaScript: 32,84 %</title></rect>
+<rect x="577.277" width="124.898" height="12" fill="#c6538c"><title>SCSS: 27,63 %</title></rect>
+<rect x="702.175" width="9.782" height="12" fill="#663399"><title>CSS: 2,16 %</title></rect>
+<rect x="711.958" width="0.042" height="12" fill="#4F5D95"><title>PHP: &lt;0,01 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 486)">
+<title>facultad</title>
+<text x="4" y="11">facultad</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#3572A5"><title>Python: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 510)">
+<title>football-data-webscraper</title>
+<text x="4" y="11">football-data-webscraper</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#3572A5"><title>Python: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 534)">
+<title>frontend-dev</title>
+<text x="4" y="11">frontend-dev</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="256.912" height="12" fill="#e34c26"><title>HTML: 56,84 %</title></rect>
+<rect x="516.912" width="195.088" height="12" fill="#663399"><title>CSS: 43,16 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 558)">
+<title>genai-casptone-project</title>
+<text x="4" y="11">genai-casptone-project</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#DA5B0B"><title>Jupyter Notebook: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 582)">
+<title>godot-mcp-extended</title>
+<text x="4" y="11">godot-mcp-extended</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="290.836" height="12" fill="#3178c6"><title>TypeScript: 64,34 %</title></rect>
+<rect x="550.836" width="133.932" height="12" fill="#355570"><title>GDScript: 29,63 %</title></rect>
+<rect x="684.768" width="27.232" height="12" fill="#f1e05a"><title>JavaScript: 6,02 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 606)">
+<title>js_practico</title>
+<text x="4" y="11">js_practico</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="305.743" height="12" fill="#f1e05a"><title>JavaScript: 67,64 %</title></rect>
+<rect x="565.743" width="146.257" height="12" fill="#e34c26"><title>HTML: 32,36 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 630)">
+<title>local-news-summarizer</title>
+<text x="4" y="11">local-news-summarizer</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="320.720" height="12" fill="#f1e05a"><title>JavaScript: 70,96 %</title></rect>
+<rect x="580.720" width="128.080" height="12" fill="#e34c26"><title>HTML: 28,34 %</title></rect>
+<rect x="708.799" width="3.201" height="12" fill="#384d54"><title>Dockerfile: 0,71 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 654)">
+<title>mayun-discbot</title>
+<text x="4" y="11">mayun-discbot</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="447.476" height="12" fill="#3572A5"><title>Python: 99,00 %</title></rect>
+<rect x="707.476" width="4.524" height="12" fill="#3B2F63"><title>Procfile: 1,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 678)">
+<title>my-portfolio</title>
+<text x="4" y="11">my-portfolio</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="198.509" height="12" fill="#00ADD8"><title>Go: 43,92 %</title></rect>
+<rect x="458.509" width="149.565" height="12" fill="#663399"><title>CSS: 33,09 %</title></rect>
+<rect x="608.074" width="98.822" height="12" fill="#66D0DD"><title>templ: 21,86 %</title></rect>
+<rect x="706.896" width="2.894" height="12" fill="#f1e05a"><title>JavaScript: 0,64 %</title></rect>
+<rect x="709.790" width="2.210" height="12" fill="#427819"><title>Makefile: 0,49 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 702)">
+<title>option-volatility-smile-analysis</title>
+<text x="4" y="11">option-volatility-smile-analysis</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#DA5B0B"><title>Jupyter Notebook: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 726)">
+<title>prog4</title>
+<text x="4" y="11">prog4</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="332.227" height="12" fill="#e34c26"><title>HTML: 73,50 %</title></rect>
+<rect x="592.227" width="115.165" height="12" fill="#b07219"><title>Java: 25,48 %</title></rect>
+<rect x="707.392" width="2.783" height="12" fill="#663399"><title>CSS: 0,62 %</title></rect>
+<rect x="710.176" width="1.824" height="12" fill="#f1e05a"><title>JavaScript: 0,40 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 750)">
+<title>proxy_rotation</title>
+<text x="4" y="11">proxy_rotation</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#3572A5"><title>Python: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 774)">
+<title>python-crypto-trading-bot</title>
+<text x="4" y="11">python-crypto-trading-bot</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#DA5B0B"><title>Jupyter Notebook: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 798)">
+<title>setautoval</title>
+<text x="4" y="11">setautoval</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#3572A5"><title>Python: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 822)">
+<title>spending-tracker</title>
+<text x="4" y="11">spending-tracker</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="445.003" height="12" fill="#3178c6"><title>TypeScript: 98,45 %</title></rect>
+<rect x="705.003" width="3.065" height="12" fill="#663399"><title>CSS: 0,68 %</title></rect>
+<rect x="708.068" width="1.747" height="12" fill="#f1e05a"><title>JavaScript: 0,39 %</title></rect>
+<rect x="709.815" width="1.087" height="12" fill="#384d54"><title>Dockerfile: 0,24 %</title></rect>
+<rect x="710.903" width="0.722" height="12" fill="#336790"><title>PLpgSQL: 0,16 %</title></rect>
+<rect x="711.624" width="0.376" height="12" fill="#89e051"><title>Shell: 0,08 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 846)">
+<title>sql-data-warehouse</title>
+<text x="4" y="11">sql-data-warehouse</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#e38c00"><title>TSQL: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 870)">
+<title>subslikescript-webscraper</title>
+<text x="4" y="11">subslikescript-webscraper</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#3572A5"><title>Python: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 894)">
+<title>worldometer_scraper</title>
+<text x="4" y="11">worldometer_scraper</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#3572A5"><title>Python: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 918)">
+<title>yt-playlist-time-calculator</title>
+<text x="4" y="11">yt-playlist-time-calculator</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#3572A5"><title>Python: 100,00 %</title></rect>
+</g>
+</g>
+<g transform="translate(0 942)">
+<title>yt_downloader</title>
+<text x="4" y="11">yt_downloader</text>
+<g clip-path="url(#repo-bar)">
+<rect x="260.000" width="452.000" height="12" fill="#3572A5"><title>Python: 100,00 %</title></rect>
+</g>
+</g>
+</svg>

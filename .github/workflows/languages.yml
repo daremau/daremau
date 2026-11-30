@@ -16,18 +16,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-      - name: Generate chart
+      - name: Generate charts
         env:
           GH_TOKEN: ${{ github.token }}
           PROFILE_OWNER: ${{ github.repository_owner }}
-        run: python3 scripts/update_languages.py "$PROFILE_OWNER" languages.svg
-      - name: Publish chart
+        run: python3 scripts/update_languages.py "$PROFILE_OWNER" languages.svg repo-languages.svg
+      - name: Publish charts
         run: |
-          if git diff --quiet -- languages.svg; then
+          git add -- languages.svg repo-languages.svg
+          if git diff --cached --quiet; then
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- languages.svg
-          git commit -m "Update languages chart"
+          git commit -m "Update language charts"
           git push
